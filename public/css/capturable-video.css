@@ -1,0 +1,13 @@
+.capturable-video-wrap {
+	margin: 1.5em 0;
+}
+
+.capturable-video-player {
+	width: 100%;
+	max-width: 640px;
+	height: auto;
+	border-radius: 8px;
+	background: #000;
+	display: block;
+	margin: 0 auto;
+}

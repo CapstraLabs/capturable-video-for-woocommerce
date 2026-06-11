@@ -1,0 +1,47 @@
+.capturable-wrap .capturable-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 20px;
+	margin-top: 16px;
+	max-width: 720px;
+}
+
+.capturable-metabox-section {
+	border-bottom: 1px solid #f0f0f1;
+	padding-bottom: 12px;
+	margin-bottom: 12px;
+}
+
+.capturable-metabox-section:last-of-type {
+	border-bottom: 0;
+}
+
+.capturable-metabox .capturable-preview {
+	max-width: 320px;
+	max-height: 320px;
+	display: block;
+	margin-bottom: 8px;
+	border-radius: 4px;
+	background: #000;
+}
+
+.capturable-status {
+	font-weight: 600;
+}
+
+.capturable-error,
+.capturable-msg-error {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+.capturable-msg-ok {
+	color: #007017;
+	font-weight: 600;
+}
+
+#capturable-metabox-message {
+	min-height: 20px;
+	margin-top: 6px;
+}
